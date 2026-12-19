@@ -42,7 +42,6 @@ Example:
 
 These numbers are made up, just to show the layout. You need **replicates** for each combination of A and B, otherwise the model has no degrees of freedom for the error.
 
-> **Note:** please don't upload real or confidential lab data to a public repository.
 
 ## How to run
 
